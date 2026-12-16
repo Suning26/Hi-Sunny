@@ -2,12 +2,12 @@
 
 ---
 
-#Sunny#
+# Sunny
 
-##Overlook##
+## Overview
 
-the web is just a personal space, where I make something to record my life. It's not so offical, so surfing it freely.
+This site is just a personal space where I make things to record my life. It isn't very official, so feel free to look around.
 
-thanks.
+Thanks.
 
-##Done##
+## Done
